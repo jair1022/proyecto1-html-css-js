@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Proyecto 1 – CRUD Básico</title>
+  <link rel="stylesheet" href="./assets/styles.css" />
+</head>
+<body>
+
+  <h1>Parcial 2 – CRUD con API</h1>
+  <p>Versión sencilla y funcional del CRUD con JavaScript y Fetch</p>
+
+  <h2>Formulario</h2>
+  <form id="todo-form">
+    <input type="hidden" id="id" />
+
+    <label>Título *</label>
+    <input id="title" placeholder="Ej: Comprar pan" required /><br>
+
+    <label>Descripción</label>
+    <input id="description" placeholder="Opcional" /><br>
+
+    <label>Prioridad</label>
+    <input id="priority" placeholder="Alta / Media / Baja o 1/2/3" /><br>
+
+    <label>Fecha límite</label>
+    <input id="dueAt" type="datetime-local" /><br>
+
+    <button type="submit">Guardar</button>
+    <button type="reset" onclick="document.getElementById('id').value=''">Limpiar</button>
+  </form>
+
+  <hr>
+
+  <h2>Consultar</h2>
+  <input id="searchId" placeholder="Buscar por ID..." />
+  <button id="btn-search">Buscar</button>
+  <button id="btn-all">Ver todos</button>
+
+  <div id="messages"></div>
+
+  <h2>Listado</h2>
+  <table border="1" width="100%" id="todo-table">
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Título</th>
+        <th>Descripción</th>
+        <th>Prioridad</th>
+        <th>Fecha límite</th>
+        <th>Acciones</th>
+      </tr>
+    </thead>
+    <tbody id="todo-list"></tbody>
+  </table>
+
+  <p class="small">API: https://todoapitest.juansegaliz.com/todos</p>
+
+  <script src="./app.js"></script>
+</body>
+</html>

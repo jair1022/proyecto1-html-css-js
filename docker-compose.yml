@@ -1,0 +1,11 @@
+version: "3.9"
+
+services:
+  web:
+    build: .
+    container_name: proyecto1_html_js
+    ports:
+      - "8081:80"
+    volumes:
+      - .:/usr/share/nginx/html
+    restart: unless-stopped
